@@ -1,0 +1,23 @@
+// English-only alert templates with new alert types: CIRCUIT_BREAKER, EARNINGS_SURPRISE, FOREIGN_FLOW, IPO_ALERT
+export const ALERTS_EN = [
+  { type: 'ai',          symbol: '6758', msg: 'EPS surprise — Sony Q3 +12.4% vs consensus, raising guidance' },
+  { type: 'tech',        symbol: '9984', msg: 'Golden Cross — SoftBank 25MA crosses above 75MA' },
+  { type: 'risk',        symbol: '7203', msg: 'RSI 78.4 overbought — Toyota approaching key resistance ¥3,300' },
+  { type: 'tech',        symbol: '6861', msg: 'Unusual volume spike ×3.2 — Keyence above 30-day average' },
+  { type: 'ai',          symbol: '8306', msg: 'BOJ catalyst detected — MUFG rate-sensitivity HIGH ahead of policy meeting' },
+  { type: 'tech',        symbol: '9433', msg: 'Support test — KDDI ¥4,480 pivotal zone' },
+  { type: 'foreign',     symbol: '7974', msg: 'Heavy foreign buying — Nintendo +¥8.2B inflow today' },
+  { type: 'risk',        symbol: '9983', msg: 'Death Cross forming — Fast Retailing bearish technical signal' },
+  { type: 'ai',          symbol: '4063', msg: 'DCF gap +18% — Shin-Etsu undervalued vs intrinsic value' },
+  { type: 'tech',        symbol: '6098', msg: 'Breakout above ¥8,200 — Recruit on rising volume' },
+  { type: 'risk',        symbol: '7203', msg: 'Yen carry unwind risk — Toyota export sensitivity elevated' },
+  { type: 'ai',          symbol: '9984', msg: 'AI sector rotation — SoftBank beneficiary profile per scenario engine' },
+  { type: 'earn',        symbol: '6758', msg: 'EARNINGS SURPRISE — Sony beats EPS by 11.6%, gaming margin expansion' },
+  { type: 'earn',        symbol: '6861', msg: 'EARNINGS SURPRISE — Keyence Q3 op profit +14% vs consensus' },
+  { type: 'foreign',     symbol: '8306', msg: 'Foreign flow — MUFG 5-day net buy ¥124B by US institutional accounts' },
+  { type: 'foreign',     symbol: '6758', msg: 'Foreign flow — Sony 3-day net buy ¥58B from European pension funds' },
+  { type: 'ipo',         symbol: '9997C', msg: 'IPO ALERT — Sakura Cloud Networks listing in 2 days, oversubscribed 14x' },
+  { type: 'ipo',         symbol: '9999A', msg: 'IPO ALERT — TerraQuant Robotics +12% on first 3 days post-listing' },
+  { type: 'circuit',     symbol: '9433', msg: 'CIRCUIT BREAKER — KDDI hit upper limit (STOP HIGH) on news', priority: true },
+  { type: 'circuit',     symbol: '9501', msg: 'CIRCUIT BREAKER — TEPCO trading halt 5 min on volatility', priority: true },
+];
